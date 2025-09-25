@@ -1,0 +1,39 @@
+{
+    "strategy": {
+        "name": "RSI_Mean_Reversion_Double_Confirmation",
+        "version": "1.0",
+        "timeframes": [
+            "1H",
+            "4H",
+            "5T",
+            "15T"
+        ],
+        "instruments": [
+            "EUR/USD",
+            "GBP/USD",
+            "USD/JPY"
+        ],
+        "risk_per_trade": 0.02,
+        "max_positions": 3,
+        "created": "2025-09-25 07:34:20"
+    },
+    "parameters": {
+        "rsi_fast": 2,
+        "rsi_slow": 14,
+        "atr_period": 14,
+        "rsi_fast_oversold": 15,
+        "rsi_fast_overbought": 85,
+        "rsi_slow_oversold": 30,
+        "rsi_slow_overbought": 70,
+        "rsi_neutral_low": 45,
+        "rsi_neutral_high": 55,
+        "atr_multiplier": 2.0
+    },
+    "export_timestamp": "2025-09-25 07:34:21",
+    "data_summary": {
+        "total_bars": 100,
+        "total_signals": 19,
+        "long_signals": 10,
+        "short_signals": 9
+    }
+}

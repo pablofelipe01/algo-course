@@ -1,0 +1,116 @@
+{
+  "timestamp": "2025-09-23T11:56:25.686839",
+  "engine_config": {
+    "name": "Paper_Trading_Engine",
+    "version": "1.0",
+    "initial_capital": 1000,
+    "risk_per_trade": 0.02,
+    "commission": 0.0002,
+    "slippage": 0.0001,
+    "max_concurrent_trades": 5,
+    "update_frequency": 60,
+    "data_source": "simulation",
+    "auto_trading": false,
+    "created": "2025-09-23 10:38:38"
+  },
+  "engine_status": {
+    "timestamp": "2025-09-23T11:56:25.686846",
+    "capital_actual": 995.8089290789476,
+    "capital_inicial": 1000,
+    "pnl_total": 0.0,
+    "return_pct": -0.4191070921052415,
+    "total_trades": 0,
+    "winning_trades": 0,
+    "win_rate": 0.0,
+    "current_drawdown": 0.0,
+    "max_drawdown": 0.0,
+    "posiciones_abiertas": 2,
+    "is_running": true
+  },
+  "risk_config": {
+    "max_drawdown_pct": 15.0,
+    "max_risk_per_trade": 2.0,
+    "max_concurrent_trades": 5,
+    "default_stop_loss_pct": 2.0,
+    "default_take_profit_pct": 4.0,
+    "max_daily_loss_pct": 5.0,
+    "position_size_method": "fixed_risk",
+    "emergency_stop": false
+  },
+  "risk_status": {
+    "risk_monitoring_active": true,
+    "emergency_stop": false,
+    "current_drawdown": 0.0,
+    "max_drawdown_limit": 15.0,
+    "open_positions": 2,
+    "max_positions_limit": 5,
+    "daily_pnl": 0.0,
+    "max_daily_loss_limit": 5.0,
+    "total_alerts": 0,
+    "last_alert": null
+  },
+  "virtual_trades": [
+    {
+      "id": 1,
+      "timestamp": "2025-09-23T11:28:37.409726",
+      "symbol": "EURUSD",
+      "direction": "BUY",
+      "volume": 10000,
+      "entry_price": 1.084038137837874,
+      "commission": 2.168076275675748,
+      "status": "OPEN",
+      "pnl": 0.0
+    },
+    {
+      "id": 2,
+      "timestamp": "2025-09-23T11:28:37.413985",
+      "symbol": "GBPUSD",
+      "direction": "SELL",
+      "volume": 8000,
+      "entry_price": 1.2643716533603926,
+      "commission": 2.0229946453766283,
+      "status": "OPEN",
+      "pnl": 0.0
+    }
+  ],
+  "open_positions": {
+    "1": {
+      "id": 1,
+      "timestamp": "2025-09-23T11:28:37.409726",
+      "symbol": "EURUSD",
+      "direction": "BUY",
+      "volume": 10000,
+      "entry_price": 1.084038137837874,
+      "commission": 2.168076275675748,
+      "status": "OPEN",
+      "pnl": 0.0
+    },
+    "2": {
+      "id": 2,
+      "timestamp": "2025-09-23T11:28:37.413985",
+      "symbol": "GBPUSD",
+      "direction": "SELL",
+      "volume": 8000,
+      "entry_price": 1.2643716533603926,
+      "commission": 2.0229946453766283,
+      "status": "OPEN",
+      "pnl": 0.0
+    }
+  },
+  "current_prices": {
+    "EURUSD": 1.0760811669064656,
+    "GBPUSD": 1.25937806100899,
+    "USDJPY": 149.8303949038341,
+    "AUDUSD": 0.6899824725381031
+  },
+  "performance_metrics": {
+    "total_closed_trades": 0,
+    "avg_trade_duration": 0,
+    "profit_factor": 0,
+    "largest_win": 0,
+    "largest_loss": 0,
+    "avg_win": 0,
+    "avg_loss": 0,
+    "win_loss_ratio": 0
+  }
+}

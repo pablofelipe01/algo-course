@@ -1,0 +1,10 @@
+{"timestamp": "2025-09-25T07:39:23.365251", "type": "SYSTEM", "severity": "INFO", "message": "Sistema de alertas iniciado", "data": {}}
+{"timestamp": "2025-09-25T07:39:23.365681", "type": "SYSTEM_TEST", "severity": "INFO", "message": "Sistema de alertas funcionando correctamente", "data": {}}
+{"timestamp": "2025-09-25T07:39:23.365774", "type": "CONNECTION_TEST", "severity": "WARNING", "message": "Prueba de alerta tipo WARNING", "data": {}}
+{"timestamp": "2025-09-25T07:39:23.397885", "type": "CONNECTOR", "severity": "INFO", "message": "Connector de datos inicializado", "data": {}}
+{"timestamp": "2025-09-25T07:39:23.739921", "type": "AUTH", "severity": "INFO", "message": "Autenticación exitosa - Cuenta: None", "data": {"account_id": "AR00A", "account_name": null, "timezone": -5, "environment": "live"}}
+{"timestamp": "2025-09-25T07:39:23.928376", "type": "PRICES", "severity": "WARNING", "message": "Error obteniendo precios: 400", "data": {}}
+{"timestamp": "2025-09-25T07:39:24.162257", "type": "CONFIG", "severity": "INFO", "message": "Épicos actualizados a instrumentos específicos: 6 instrumentos", "data": {"old_count": 5, "new_epics": ["CS.D.EURUSD.MINI.IP", "CS.D.GBPUSD.MINI.IP", "CS.D.USDJPY.MINI.IP", "IX.D.SPTRD.MINI.IP", "IX.D.DOW.MINI.IP", "CS.D.USCGC.MINI.IP"]}}
+{"timestamp": "2025-09-25T07:39:28.606227", "type": "SMART_MONITOR", "severity": "INFO", "message": "Smart Monitor inicializado", "data": {}}
+{"timestamp": "2025-09-25T07:39:35.929871", "type": "🧪 INICIANDO PRUEBA DE PRECIOS EN VIVO", "severity": "INFO", "message": "test", "data": {}}
+{"timestamp": "2025-09-25T07:40:09.116632", "type": "Rendimiento parcial: 0/6 instrumentos", "severity": "WARNING", "message": "test", "data": {}}

@@ -1,0 +1,40 @@
+{
+    "name": "Generic_Risk_Manager",
+    "version": "1.0",
+    "created": "2025-09-23 09:51:29",
+    "profiles": {
+        "conservative": {
+            "max_risk_per_trade": 0.01,
+            "max_daily_risk": 0.03,
+            "max_drawdown": 0.1,
+            "position_sizing_method": "fixed_percent",
+            "stop_loss_method": "atr",
+            "atr_multiplier": 2.0
+        },
+        "moderate": {
+            "max_risk_per_trade": 0.02,
+            "max_daily_risk": 0.05,
+            "max_drawdown": 0.15,
+            "position_sizing_method": "atr_based",
+            "stop_loss_method": "atr",
+            "atr_multiplier": 2.5
+        },
+        "aggressive": {
+            "max_risk_per_trade": 0.03,
+            "max_daily_risk": 0.08,
+            "max_drawdown": 0.2,
+            "position_sizing_method": "kelly",
+            "stop_loss_method": "atr",
+            "atr_multiplier": 3.0
+        },
+        "trader_pro": {
+            "max_risk_per_trade": 0.025,
+            "max_daily_risk": 0.06,
+            "max_drawdown": 0.18,
+            "position_sizing_method": "kelly",
+            "stop_loss_method": "atr",
+            "atr_multiplier": 2.2,
+            "created": "2025-09-25 07:35:47"
+        }
+    }
+}

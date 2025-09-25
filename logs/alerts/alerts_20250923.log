@@ -1,0 +1,10 @@
+{"timestamp": "2025-09-23T12:15:35.759200", "type": "SYSTEM", "severity": "INFO", "message": "Sistema de alertas iniciado", "data": {}}
+{"timestamp": "2025-09-23T12:15:35.760393", "type": "SYSTEM_TEST", "severity": "INFO", "message": "Sistema de alertas funcionando correctamente", "data": {}}
+{"timestamp": "2025-09-23T12:15:35.760816", "type": "CONNECTION_TEST", "severity": "WARNING", "message": "Prueba de alerta tipo WARNING", "data": {}}
+{"timestamp": "2025-09-23T12:17:53.221992", "type": "CONNECTOR", "severity": "INFO", "message": "Connector de datos inicializado", "data": {}}
+{"timestamp": "2025-09-23T12:17:53.845598", "type": "AUTH", "severity": "INFO", "message": "Autenticación exitosa - Cuenta: None", "data": {"account_id": "AR00A", "account_name": null, "timezone": -5, "environment": "live"}}
+{"timestamp": "2025-09-23T12:17:54.050781", "type": "PRICES", "severity": "WARNING", "message": "Error obteniendo precios: 400", "data": {}}
+{"timestamp": "2025-09-23T12:21:28.623250", "type": "MONITOR", "severity": "INFO", "message": "Live Monitor inicializado", "data": {}}
+{"timestamp": "2025-09-23T12:26:36.998969", "type": "AUTOFIX", "severity": "INFO", "message": "Correcciones automáticas aplicadas: 2", "data": {}}
+{"timestamp": "2025-09-23T12:28:26.853509", "type": "CONFIG", "severity": "INFO", "message": "Épicos actualizados a instrumentos específicos: 6 instrumentos", "data": {"old_count": 8, "new_epics": ["CS.D.EURUSD.MINI.IP", "CS.D.GBPUSD.MINI.IP", "CS.D.USDJPY.MINI.IP", "IX.D.SPTRD.MINI.IP", "IX.D.DOW.MINI.IP", "CS.D.USCGC.MINI.IP"]}}
+{"timestamp": "2025-09-23T12:28:31.516776", "type": "PRICES", "severity": "WARNING", "message": "Error obteniendo precios: 400", "data": {}}
