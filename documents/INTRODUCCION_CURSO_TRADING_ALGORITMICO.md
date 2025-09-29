@@ -182,12 +182,10 @@ data['RSI'].plot()  # ¡Gráfico aparece al instante!
 📦 Algoritmic-Trading-Framework/
 ├── 📓 NB00_Setup.ipynb           # Configuración inicial
 ├── 📓 NB01_Data_Connector.ipynb  # Conexión a datos
-├── 📓 NB02_Strategy_Template.ipynb # Tu estrategia
-├── 📓 NB03_Backtester.ipynb      # Validación histórica
-├── 📓 NB04_Risk_Manager.ipynb    # Gestión de riesgo
-├── 📓 NB05_Live_Monitor.ipynb    # Monitoreo tiempo real
-├── 📓 NB06_Live_Trading.ipynb    # Trading en vivo (futuro)
-├── 📓 NB07_ML_Optimizer.ipynb    # Optimización IA
+├── 📓 NB02_Strategy_Template.ipynb # Tu estrategie
+├── 📓 NB03_Risk_Manager.ipynb    # Gestión de riesgo
+├── 📓 NB04_Live_Monitor.ipynb    # Monitoreo tiempo real
+├── 📓 NB05_Live_Trading.ipynb    # Trading en vivo (futuro)
 ├── 📂 data/                      # Datos descargados
 ├── 📂 results/                   # Resultados de backtests
 └── 📂 logs/                      # Registros del sistema

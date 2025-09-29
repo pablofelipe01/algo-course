@@ -1,0 +1,17 @@
+{
+  "strategy_name": "Kalman Filter Pairs Trading",
+  "instruments": "EUR/USD + GBP/USD Mini",
+  "method_winner": "din\u00e1micas",
+  "final_pnl": 0.221471421505559,
+  "total_trades": "23",
+  "backtest_period": "2025-07-31 08:00:00 to 2025-09-26 15:00:00",
+  "kalman_params": {
+    "Q": 1e-06,
+    "R": 0.001
+  },
+  "trading_params": {
+    "entry_threshold": 2.0,
+    "exit_threshold": 0.5,
+    "stop_loss_threshold": 3.5
+  }
+}

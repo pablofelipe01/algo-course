@@ -1,0 +1,10 @@
+{
+  "strategy": "Kalman Filter Pairs Trading",
+  "initial_capital": 1000,
+  "final_capital": 1000.2214714215056,
+  "total_return_pct": 0.02214714215056368,
+  "annualized_return_pct": 0.14200156959625065,
+  "total_trades": 22,
+  "period_days": 57,
+  "recommended_method": "Bandas Din\u00e1micas"
+}

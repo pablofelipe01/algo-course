@@ -1,39 +1,33 @@
 {
     "strategy": {
-        "name": "RSI_Mean_Reversion_Double_Confirmation",
+        "name": "EGARCH_Volatility_Mean_Reversion",
         "version": "1.0",
         "timeframes": [
-            "1H",
-            "4H",
-            "5T",
-            "15T"
+            "1H"
         ],
         "instruments": [
-            "EUR/USD",
-            "GBP/USD",
-            "USD/JPY"
+            "EUR/USD"
         ],
         "risk_per_trade": 0.02,
         "max_positions": 3,
-        "created": "2025-09-25 07:34:20"
+        "created": "2025-09-25 12:26:21"
     },
     "parameters": {
-        "rsi_fast": 2,
-        "rsi_slow": 14,
-        "atr_period": 14,
-        "rsi_fast_oversold": 15,
-        "rsi_fast_overbought": 85,
-        "rsi_slow_oversold": 30,
-        "rsi_slow_overbought": 70,
-        "rsi_neutral_low": 45,
-        "rsi_neutral_high": 55,
+        "model_type": "EGARCH_Simulated",
+        "omega": 5e-06,
+        "alpha": 0.08,
+        "gamma": -0.05,
+        "beta": 0.9,
+        "nu": 6.5,
+        "vol_threshold_low": 0.3,
+        "vol_threshold_high": 0.7,
         "atr_multiplier": 2.0
     },
-    "export_timestamp": "2025-09-25 07:34:21",
+    "export_timestamp": "2025-09-25 12:26:21",
     "data_summary": {
-        "total_bars": 100,
-        "total_signals": 19,
-        "long_signals": 10,
-        "short_signals": 9
+        "total_bars": 1000,
+        "total_signals": 8,
+        "long_signals": 5,
+        "short_signals": 3
     }
 }
